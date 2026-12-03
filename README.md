@@ -24,6 +24,6 @@ Most of what I build sits between web apps and hardware: Laravel back ends that 
   <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/nurettebayosa/nurettebayosa/output/snake.svg" />
 </picture>
 
-[Portfolio](https://portfolio-nurazizah.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nur-azizah-304356248)
+[Portfolio](https://nur-azizah-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nur-azizah-304356248)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:ffd806,40:772631,100:4a1219" />
