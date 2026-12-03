@@ -1,12 +1,12 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:4a1219,60:772631,100:ffd806&text=Hi,%20I'm%20Nur&fontColor=fff7e6&fontSize=46&fontAlignY=36&animation=fadeIn&desc=Laravel%20%C2%B7%20Python%20%C2%B7%20IoT&descAlignY=58&descSize=18" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=900&color=C0394B&center=true&vCenter=true&width=560&lines=Information+Systems+student+%40+Polsub;Intern+at+Indihealth%2C+Bandung;Web+apps+that+talk+to+hardware;Training+YOLOv8+on+my+own+photos" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=900&color=C0394B&center=true&vCenter=true&width=560&lines=Information+Systems+student+%40+Polsub;Intern+at+Indihealth%2C+Bandung;Web+apps+that+talk+to+hardware;Computer+vision+with+YOLOv8" alt="typing" />
 </p>
 
 Information Systems student at Subang State Polytechnic, currently interning at Indihealth in Bandung.
 
-Most of what I build sits between web apps and hardware: Laravel back ends that talk to ESP32 RFID readers, and a Raspberry Pi camera running a YOLOv8 model I trained on my own labeled photos.
+Most of what I build sits between web apps and hardware: Laravel back ends that talk to ESP32 RFID readers, and a Raspberry Pi camera that runs YOLOv8 object detection.
 
 **Things I've worked on**
 
