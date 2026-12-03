@@ -19,6 +19,11 @@ Most of what I build sits between web apps and hardware: Laravel back ends that 
   <img src="https://skillicons.dev/icons?i=laravel,php,mysql,python,js,tailwind,git,raspberrypi,arduino,vscode&perline=10" alt="tools" />
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nurettebayosa/nurettebayosa/output/snake-dark.svg" />
+  <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/nurettebayosa/nurettebayosa/output/snake.svg" />
+</picture>
+
 [Portfolio](https://portfolio-nurazizah.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nur-azizah-304356248)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:ffd806,40:772631,100:4a1219" />
